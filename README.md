@@ -8,18 +8,6 @@ Me especializo en el desarrollo de soluciones web utilizando Java, Spring Boot, 
 
 ---
 
-## 👩‍💻 Sobre mí
-
-- 📍 Córdoba, Argentina.
-- 🎓 Técnica Universitaria en Programación - Universidad Tecnológica Nacional.
-- 💻 Técnica en Informática.
-- 🚀 Programadora Full Stack Junior.
-- 🧠 Interés en desarrollo backend, frontend, APIs REST y bases de datos.
-- 📚 En aprendizaje continuo.
-- 🤝 Buena predisposición para el trabajo en equipo, resolución de problemas y adaptación a nuevos desafíos.
-
----
-
 ## 🧩 Perfil profesional
 
 Cuento con conocimientos en desarrollo de aplicaciones Full Stack, modelado de bases de datos, consumo y creación de APIs, control de versiones y metodologías ágiles.
